@@ -1,0 +1,24 @@
+site_name: Pip
+site_description: Building my own personal AI agent on n8n's Nod
+repo_url: https://github.com/<your-username>/pip
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Build log:
+      - build-log/index.md
+      - "28 Nov 2026: Starting the Pip build": build-log/2026-11-28-starting-the-pip-build.md
