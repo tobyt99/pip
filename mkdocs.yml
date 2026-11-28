@@ -1,6 +1,6 @@
 site_name: Pip
 site_description: Building my own personal AI agent on n8n's Nod
-repo_url: https://github.com/<your-username>/pip
+repo_url: https://github.com/tobyt99/pip
 theme:
   name: material
   features:
