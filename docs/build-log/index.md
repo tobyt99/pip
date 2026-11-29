@@ -5,3 +5,4 @@ Dated entries, newest last. Each one covers what I tried, what worked and what s
 - [28 Nov 2026: Starting the Pip build](2026-11-28-starting-the-pip-build.md)
 - [28 Nov 2026: Inspecting the live instance](2026-11-28-inspecting-the-live-instance.md)
 - [29 Nov 2026: A WhatsApp front desk for Pip](2026-11-29-whatsapp-front-desk.md)
+- [29 Nov 2026: SMS on Pip's phone](2026-11-29-sms-gate-on-pips-phone.md)
