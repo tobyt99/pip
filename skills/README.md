@@ -8,7 +8,7 @@ Skills I've written for Pip. Each folder holds one `SKILL.md` in the [Agent Skil
 
 ## Adding one to Nod
 
-Nod 0.10.12 or later can add a skill written for another agent.
+Nod 0.10.12 or later can add a skill written for another agent. Nod refuses a name another skill already has, so forget any older skill with the same name in **Settings → Skills** first.
 
 - **From the chat:** send Pip the folder's link, such as `https://github.com/tobyt99/pip/tree/main/skills/toby-voice`, and ask it to add the skill. Pip shows a preview card. Select **Add**.
 - **From Settings:** open **Settings → Skills**, select **Import**, paste the whole `SKILL.md` and select **Add skill**.

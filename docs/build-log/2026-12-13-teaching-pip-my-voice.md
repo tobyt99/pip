@@ -28,5 +28,5 @@ I also gave it my two best-performing posts as examples of the shape that works.
 
 ## Next
 
-- Import the skill into Pip from its GitHub link, and retire the older style overlay so there's one source.
+- Upgrade Nod, forget the older style overlay (it has the same name, and Nod won't add a second skill called `toby-voice`), then import the new one from its GitHub link. My weekly drift check now looks for the imported skill instead of the overlay.
 - Give Pip a real voice note and see whether the draft passes my own rules. The first test is simple: no spaced hyphens.
